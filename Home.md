@@ -1,1 +1,1 @@
-Welcome to the draft-dns-capture-format wiki!
+![](https://github.com/dns-stats/draft-dns-capture-format/blob/master/cdns_format.svg)
