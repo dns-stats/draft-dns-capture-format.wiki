@@ -1,1 +1,1 @@
-![](https://github.com/dns-stats/draft-dns-capture-format/blob/master/cdns_format.svg)
+[cdns_format.svg](https://github.com/dns-stats/draft-dns-capture-format/blob/master/cdns_format.svg)
